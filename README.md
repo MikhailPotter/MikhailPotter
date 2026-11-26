@@ -1,15 +1,9 @@
-# Mikhail Goncharov
-
-I’m a reinforcement learning engineer on the team building one of the world’s top five language models. I work on model alignment and build open-source tools for developers who work with coding agents.
-
-## Engineering Workflow Skills
-
-I built [Engineering Workflow Skills](https://github.com/MikhailPotter/skills) to help developers take a bug report or feature request through planning, implementation, and independent review. You decide what the change should do. A separate agent checks the result against those same criteria.
-
 > “I saw *Saved*, refreshed the editor, and lost my last paragraph.”
 
-The walkthrough starts with that report. Seeing *Saved* gives the reviewer a concrete test. Add a paragraph, wait for the editor to acknowledge the save, then refresh. Does the exact paragraph come back?
+That one word, *Saved*, gives you a test for the fix. Type a paragraph, wait for *Saved*, then refresh immediately. Does the exact text come back?
 
-[Walk through the bug](https://github.com/MikhailPotter/skills/blob/main/docs/workflow.md) · [Install the skills in your project](https://github.com/MikhailPotter/skills#install)
+I built **Engineering Workflow Skills** for bugs like this. Bring a bug from your own repo and start with the **Problem** skill. It helps you turn the report into a check you agree on before any code changes. Once an agent implements the fix, a separate reviewer tries to reproduce the original bug and reports what happened.
 
-Follow me here on GitHub for new tools and updates to the skills.
+[Walk through the editor bug](https://github.com/MikhailPotter/skills/blob/main/docs/workflow.md) · [Try the skills in your repo](https://github.com/MikhailPotter/skills#install)
+
+Follow me on GitHub for new tools and worked examples of how I debug and review code with agents.
